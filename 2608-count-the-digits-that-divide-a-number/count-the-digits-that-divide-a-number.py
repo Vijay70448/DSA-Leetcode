@@ -1,5 +1,5 @@
 class Solution:
-    def countDigits(self, num: int) -> int:
+    def countDigits(self, num):
         ans = 0
         a = num
 
