@@ -1,15 +1,26 @@
 class Solution {
     public boolean isOneBitCharacter(int[] bits) {
-        ArrayList<Integer> list = new ArrayList<>();
-        for(int i=0;i<bits.length;i++){
-            if(bits[i]==1){
-                list.add(2);
+
+        int i=0;
+        boolean flag=false;
+        while(i<bits.length){
+
+            if(i==bits.length-1 && bits[i]==0){
+                flag=true;
+            }
+            if(bits[i]==0){
                 i++;
             }
-            else{
-                list.add(1);
+            else {
+                i+=2;
             }
+            
         }
-        return list.get(list.size()-1)==1;
+
+        if(flag){
+            return true;
+        }
+        return false;
+        
     }
 }
